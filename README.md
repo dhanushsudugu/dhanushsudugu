@@ -1,86 +1,64 @@
 <div align="center">
 
-# Hi, I'm Dhanush Reddy Sudugu 👋
+# Dhanush Reddy Sudugu
 
-### AI/ML Engineer | Generative AI | Agentic AI | Software Engineering
+### AI/ML Engineer | Python Developer | Generative AI
 
-Building intelligent applications with LLMs, retrieval-augmented generation, machine learning and cloud-native APIs.
+Enterprise AI • Retrieval-Augmented Generation • Intelligent Document Processing • MLOps
 
-[![GitHub](https://img.shields.io/badge/GitHub-dhanushsudugu-181717?style=for-the-badge&logo=github)](https://github.com/dhanushsudugu)
-![Profile views](https://komarev.com/ghpvc/?username=dhanushsudugu&style=for-the-badge&color=0891b2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanushreddysudugu/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/dhanushsudugu?tab=repositories)
 
 </div>
 
 ## About me
 
-- B.S. in Computer Science, AI & Machine Learning track — Rider University.
-- B.Tech in Computer Science and Engineering, AI & ML.
-- Professional experience in IT systems, automation, analytics and API testing.
-- Research experience in machine learning and generative models.
-- Interested in AI/ML engineering, forward deployed engineering and software engineering opportunities.
+My technical focus is Python-based AI applications, enterprise retrieval systems, intelligent document processing and cloud-native microservices, with particular interest in insurance and healthcare workflows.
 
-## Technical toolkit
+- Generative AI: grounded answers, embeddings, vector search, prompt engineering and LLM evaluation.
+- Backend engineering: FastAPI, REST APIs and enterprise data integration.
+- Responsible AI: privacy-aware processing, auditability and hallucination reduction.
+- MLOps: containerization, CI/CD, monitoring and inference reliability.
 
-**Languages & backend**
+## Technical stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+| Area | Technologies |
+| --- | --- |
+| Generative AI | GPT-4, Azure OpenAI, Claude, LangChain, LlamaIndex, Hugging Face, RAG, LoRA/PEFT |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, XGBoost, BERT, NLP |
+| Vector search | FAISS, Azure AI Search, Pinecone, Weaviate, Milvus, pgVector |
+| Backend | Python, FastAPI, Flask, Django, REST APIs, GraphQL, SQLAlchemy |
+| Cloud | Azure AI, AWS Bedrock, SageMaker, Lambda, S3, GCP Vertex AI |
+| MLOps | Docker, Kubernetes/AKS, MLflow, LangSmith, Evidently AI, Prometheus, Grafana, Jenkins, Azure DevOps |
+| Data engineering | SQL, Pandas, NumPy, Snowflake, Spark, Databricks, Kafka, Airflow |
+| Databases & BI | PostgreSQL, Oracle, MySQL, MongoDB, Redis, Tableau, Power BI |
 
-**AI, ML & data**
+## Public portfolio
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain)
-![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-![Pinecone](https://img.shields.io/badge/Pinecone-111827?style=flat-square)
-![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=flat-square)
+### [Insurance Underwriting RAG Assistant](https://github.com/dhanushsudugu/ai-underwriting-assistant)
 
-**Cloud, DevOps & analytics**
+A synthetic insurance policy question-answering demonstration featuring TF-IDF retrieval, source citations, optional Azure OpenAI generation through LangChain, FastAPI, Docker and retrieval evaluation.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+## Portfolio development roadmap
 
-## Selected projects & research
+| Project | Technical focus |
+| --- | --- |
+| Intelligent document processing | Azure AI Document Intelligence, structured extraction and validation |
+| Claims summarization | GPT-4, grounded summaries, FastAPI |
+| Agentic insurance assistant | Multi-source retrieval, tool integration and coverage questions |
+| LLM evaluation and monitoring | Retrieval metrics, groundedness, latency and token usage |
+| Healthcare ETL | Python, Pandas, SQL, reconciliation and validation |
+| Claims anomaly detection | Duplicate detection, fraud patterns and payment anomalies |
+| Cloud-native AI deployment | Docker, Kubernetes, AKS and CI/CD |
 
-| Project | Focus | Technologies |
-| --- | --- | --- |
-| [Insurance underwriting RAG demo](https://github.com/dhanushsudugu/ai-underwriting-assistant) | Synthetic policy retrieval and optional Azure OpenAI generation | Python, FastAPI, LangChain |
-| RAG knowledge assistant | Document retrieval, grounded responses and citations | Python, FastAPI, LangChain, vector search |
-| Agentic AI prototypes | Multi-step workflows, tool calling and API integration | LangGraph, LLMs, REST APIs |
-| Credit card fraud detection | Classification and imbalanced data; research presented at SPIE CVCI 2024 | Python, scikit-learn, KNN, XGBoost |
-| GAN image generation | Independent study of generative image models | Python, GANs, StyleGAN |
-| IT automation and analytics | Inventory automation, reporting and operational insights | Python, SQL, Power BI |
+Roadmap entries are planned public demonstrations, not claims of published repositories. Public examples use fictional or synthetic data, not proprietary employer code or customer records.
 
-These are summaries of research, prototypes and professional work; source code is not necessarily publicly available.
+## Education & certification
 
-## Engineering interests
-
-- Retrieval-augmented generation, embeddings and semantic search
-- Agent orchestration, tool integration and LLM evaluation
-- Grounding, privacy, reliability and latency optimization
-- Cloud deployment, REST APIs and CI/CD
+- Rider University — B.S. Computer Science, AI & Machine Learning track
+- Major GPA: 3.925 | AI/ML track GPA: 4.0
+- Data Analysis for Machine Learning — Coursera, August 2023
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhanush_Reddy_Sudugu-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanushreddysudugu/)
-
-Explore my [public repositories](https://github.com/dhanushsudugu?tab=repositories) or connect through [my GitHub profile](https://github.com/dhanushsudugu).
-
----
-
-<div align="center">
-
-*Turning research and engineering ideas into useful AI applications.*
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/dhanushreddysudugu/) · [GitHub repositories](https://github.com/dhanushsudugu?tab=repositories)
