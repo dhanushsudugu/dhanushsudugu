@@ -86,6 +86,8 @@ These are summaries of research, prototypes and professional work; source code i
 
 ## Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhanush_Reddy_Sudugu-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanushreddysudugu/)
+
 Explore my [public repositories](https://github.com/dhanushsudugu?tab=repositories) or connect through [my GitHub profile](https://github.com/dhanushsudugu).
 
 ---
