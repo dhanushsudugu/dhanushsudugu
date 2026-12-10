@@ -55,6 +55,7 @@ Building intelligent applications with LLMs, retrieval-augmented generation, mac
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
+| [Insurance underwriting RAG demo](https://github.com/dhanushsudugu/ai-underwriting-assistant) | Synthetic policy retrieval and optional Azure OpenAI generation | Python, FastAPI, LangChain |
 | RAG knowledge assistant | Document retrieval, grounded responses and citations | Python, FastAPI, LangChain, vector search |
 | Agentic AI prototypes | Multi-step workflows, tool calling and API integration | LangGraph, LLMs, REST APIs |
 | Credit card fraud detection | Classification and imbalanced data; research presented at SPIE CVCI 2024 | Python, scikit-learn, KNN, XGBoost |
@@ -74,13 +75,7 @@ These are summaries of research, prototypes and professional work; source code i
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dhanushsudugu&show_icons=true&theme=github_dark&hide_border=true)
-
 ![GitHub streak](https://streak-stats.demolab.com?user=dhanushsudugu&theme=github-dark-blue&hide_border=true)
-
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dhanushsudugu&theme=github-dark&hide_border=true)
-
-![GitHub trophies](https://github-profile-trophy.vercel.app/?username=dhanushsudugu&theme=darkhub&no-frame=true&row=1&column=4)
 
 </div>
 
