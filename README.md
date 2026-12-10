@@ -71,14 +71,6 @@ These are summaries of research, prototypes and professional work; source code i
 - Grounding, privacy, reliability and latency optimization
 - Cloud deployment, REST APIs and CI/CD
 
-## GitHub activity
-
-<div align="center">
-
-![GitHub streak](https://streak-stats.demolab.com?user=dhanushsudugu&theme=github-dark-blue&hide_border=true)
-
-</div>
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhanush_Reddy_Sudugu-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhanushreddysudugu/)
